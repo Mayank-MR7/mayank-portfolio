@@ -18,7 +18,7 @@ export default function Home() {
         />
 
         {/* Hero content */}
-        <div className="mx-auto grid min-h-screen w-full max-w-[1440px] grid-cols-1 items-center gap-12 px-6 py-16 md:px-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16 lg:px-16">
+        <div className="mx-auto grid min-h-[calc(100svh-96px)] w-full max-w-[1440px] grid-cols-1 items-center gap-12 px-6 pt-24 pb-16 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16 lg:px-16">
           {/* Left content */}
           <div>
             <AnimatedHeroDetails />
