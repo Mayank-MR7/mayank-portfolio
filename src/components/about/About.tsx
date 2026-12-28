@@ -18,7 +18,7 @@ export default function About() {
         duration: shouldReduceMotion ? 0 : 0.8,
         ease: [0.22, 1, 0.36, 1],
       }}
-      className="relative flex min-h-svh snap-start items-center bg-[#09090B] px-6 py-16 text-white sm:px-8 lg:px-16 lg:py-20"
+      className="relative flex min-h-svh snap-start items-center overflow-x-clip bg-[#09090B] px-6 py-16 text-white sm:px-8 lg:px-16 lg:py-20"
     >
       {/* Background glow */}
       <motion.div
