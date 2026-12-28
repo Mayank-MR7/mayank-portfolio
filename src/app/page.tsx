@@ -6,6 +6,7 @@ import AnimatedHeroDescription from '@/components/hero/AnimatedHeroDescription';
 
 import About from '@/components/about/About';
 import Experience from '@/components/experience/Experience';
+import Projects from '@/components/projects/Projects';
 
 export default function Home() {
   return (
@@ -43,6 +44,7 @@ export default function Home() {
       <About />
 
       <Experience />
+      <Projects/>
     </main>
   );
 }

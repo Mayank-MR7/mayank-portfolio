@@ -43,6 +43,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 0;
+  overflow-x: clip;
 }
 
 /* Full-screen section navigation on desktop */
