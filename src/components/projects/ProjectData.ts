@@ -62,6 +62,7 @@ flowchart LR
 `,
     technologies: ['React.js', 'Node.js', 'Express.js', 'MySQL', 'Redis', 'Nginx'],
     image: '/images/khattri-bank-homepage.png',
+    liveUrl: 'https://khattri.bank.in/',
   },
   {
     slug: 'secure-document-vault',
@@ -77,5 +78,6 @@ flowchart LR
     architecture: '',
     technologies: ['TypeScript', 'NestJS', 'PostgreSQL', 'Prisma', 'Redis', 'AWS S3'],
     image: '/images/secure-document-vault.png',
+    liveUrl: 'https://khattri.bank.in/',
   },
 ];
