@@ -7,6 +7,7 @@ import AnimatedHeroDescription from '@/components/hero/AnimatedHeroDescription';
 import About from '@/components/about/About';
 import Experience from '@/components/experience/Experience';
 import Projects from '@/components/projects/Projects';
+import Skills from '@/components/skills/Skills';
 
 export default function Home() {
   return (
@@ -41,10 +42,17 @@ export default function Home() {
         </div>
       </section>
 
+      {/* About Section */}
       <About />
 
+      {/* Experience Section */}
       <Experience />
-      <Projects/>
+
+      {/* Projects Section */}
+      <Projects />
+
+      {/* Skills Section */}
+      <Skills />
     </main>
   );
 }
