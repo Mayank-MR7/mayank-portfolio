@@ -15,6 +15,7 @@ export type Project = {
   architecture: string;
   technologies: string[];
   image: string;
+  liveUrl?: string;
 };
 
 type ProjectCardProps = {
